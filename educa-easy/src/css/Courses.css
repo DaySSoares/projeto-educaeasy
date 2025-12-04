@@ -1,0 +1,12 @@
+.courses-main {
+    margin-top: 24px;
+}
+
+.courses-header{
+    margin-bottom: 24px;
+}
+
+.courses-header h2, p{
+    text-align: center;
+    margin-bottom: 8px;
+}
